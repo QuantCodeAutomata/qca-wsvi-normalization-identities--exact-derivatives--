@@ -1,0 +1,95 @@
+[
+  {
+    "label": "Set 1 \u2014 sigma_0=0.20, T=1.0, s=0.0, c=0.3",
+    "sigma_0": 0.2,
+    "T": 1.0,
+    "s": 0.0,
+    "c": 0.3,
+    "chi": 0.15,
+    "C_plus_theoretical": 0.3872983346207417,
+    "C_minus_theoretical": 0.3872983346207417,
+    "varsigma": 0.2,
+    "lee_bound": 0.07745966692414835,
+    "admissible": true,
+    "slopes_agree_right": true,
+    "slopes_agree_left": true,
+    "configs": [
+      {
+        "tag": "(a) m=0 (base)",
+        "slope_right_est": 0.3899412427309038,
+        "slope_left_est": 0.3899412427309038,
+        "wing_slope_plus_est": 0.07798824854618076,
+        "wing_slope_minus_est": 0.07798824854618076
+      },
+      {
+        "tag": "(b) m=2",
+        "slope_right_est": 0.38901421122399366,
+        "slope_left_est": 0.38901421122399366,
+        "wing_slope_plus_est": 0.07780284224479873,
+        "wing_slope_minus_est": 0.07780284224479873
+      }
+    ]
+  },
+  {
+    "label": "Set 2 \u2014 sigma_0=0.30, T=0.5, s=-0.2, c=0.4",
+    "sigma_0": 0.3,
+    "T": 0.5,
+    "s": -0.2,
+    "c": 0.4,
+    "chi": 0.21000000000000002,
+    "C_plus_theoretical": 0.35825756949558407,
+    "C_minus_theoretical": 0.558257569495584,
+    "varsigma": 0.21213203435596426,
+    "lee_bound": 0.11842431391171433,
+    "admissible": true,
+    "slopes_agree_right": true,
+    "slopes_agree_left": true,
+    "configs": [
+      {
+        "tag": "(a) m=0 (base)",
+        "slope_right_est": 0.3603239642022039,
+        "slope_left_est": 0.5614734932326346,
+        "wing_slope_plus_est": 0.07643625555341915,
+        "wing_slope_minus_est": 0.11910651435638851
+      },
+      {
+        "tag": "(b) m=1",
+        "slope_right_est": 0.36094654874306925,
+        "slope_left_est": 0.5614735201322341,
+        "wing_slope_plus_est": 0.07656832567863149,
+        "wing_slope_minus_est": 0.11910652006265526
+      }
+    ]
+  },
+  {
+    "label": "Set 3 \u2014 sigma_0=0.15, T=2.0, s=0.1, c=0.2",
+    "sigma_0": 0.15,
+    "T": 2.0,
+    "s": 0.1,
+    "c": 0.2,
+    "chi": 0.10250000000000001,
+    "C_plus_theoretical": 0.37015621187164244,
+    "C_minus_theoretical": 0.27015621187164246,
+    "varsigma": 0.21213203435596426,
+    "lee_bound": 0.07852199025382883,
+    "admissible": true,
+    "slopes_agree_right": true,
+    "slopes_agree_left": true,
+    "configs": [
+      {
+        "tag": "(a) m=0 (base)",
+        "slope_right_est": 0.37321207471997436,
+        "slope_left_est": 0.2723893962434252,
+        "wing_slope_plus_est": 0.0791702366565583,
+        "wing_slope_minus_est": 0.05778251676211063
+      },
+      {
+        "tag": "(b) m=3",
+        "slope_right_est": 0.37413278179605175,
+        "slope_left_est": 0.27171726952888786,
+        "wing_slope_plus_est": 0.07936554812165253,
+        "wing_slope_minus_est": 0.05763993715481084
+      }
+    ]
+  }
+]

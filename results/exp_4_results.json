@@ -1,0 +1,88 @@
+{
+  "figure1": {
+    "fpp0_computed": -0.39999999999999997,
+    "fpp0_expected": -0.39999999999999997,
+    "fpp0_error": 0.0,
+    "g0": 0.8,
+    "g0_published": 0.8,
+    "g0_error": 0.0,
+    "wing": {
+      "chi": 0.15,
+      "C_plus": 0.3872983346207417,
+      "C_minus": 0.3872983346207417,
+      "varsigma": 0.08451542547285165,
+      "varsigma_C_pm": 0.032732683535398856,
+      "varsigma_C_plus": 0.032732683535398856,
+      "varsigma_C_minus": 0.032732683535398856,
+      "wing_g_limit": 0.2499330357142857
+    },
+    "varsigma_Cpm_published": 0.033,
+    "varsigma_Cpm_error": 0.00026731646460114583,
+    "wing_g_limit": 0.2499330357142857,
+    "wing_g_limit_published": 0.2499,
+    "wing_g_limit_error": 3.3035714285700735e-05,
+    "g_right_tail_mean": 0.2641802374877023,
+    "g_left_tail_mean": 0.2641802374877023,
+    "min_g_wide": 0.26408755225412806,
+    "density_modes": [
+      -0.04295,
+      0.04128000000000001
+    ],
+    "n_density_modes": 2,
+    "bimodal": true,
+    "survival_bounded": true,
+    "passed_fpp0": true,
+    "passed_g0": true,
+    "passed_varsigma_Cpm": true,
+    "passed_wing_g_limit": true
+  },
+  "base_convexity_stress": [
+    {
+      "sigma_0": 0.25,
+      "T": 1.0,
+      "s": 0.0,
+      "c": 0.3,
+      "min_fpp": 0.0006296895734404721,
+      "max_err_vs_analytic": 0.0,
+      "strictly_convex": true
+    },
+    {
+      "sigma_0": 0.3,
+      "T": 0.5,
+      "s": -0.5,
+      "c": 0.2,
+      "min_fpp": 0.0003018628077244233,
+      "max_err_vs_analytic": 1.0842021724855044e-18,
+      "strictly_convex": true
+    },
+    {
+      "sigma_0": 0.2,
+      "T": 2.0,
+      "s": 0.3,
+      "c": 0.5,
+      "min_fpp": 0.0004002054702091636,
+      "max_err_vs_analytic": 1.1102230246251565e-16,
+      "strictly_convex": true
+    },
+    {
+      "sigma_0": 0.4,
+      "T": 0.25,
+      "s": 0.0,
+      "c": 0.05,
+      "min_fpp": 0.0013705061117171076,
+      "max_err_vs_analytic": 0.0,
+      "strictly_convex": true
+    }
+  ],
+  "fig1_base_convexity": {
+    "sigma_0": 0.6,
+    "T": 0.01984126984126984,
+    "s": 0.0,
+    "c": 0.3,
+    "min_fpp": 0.0006296895734404721,
+    "max_err_vs_analytic": 0.0,
+    "strictly_convex": true
+  },
+  "all_base_convex": true,
+  "overall_passed": true
+}

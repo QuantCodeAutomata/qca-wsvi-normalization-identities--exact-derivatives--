@@ -1,0 +1,109 @@
+{
+  "admissible": [
+    {
+      "s": 0.0,
+      "c": 0.3,
+      "min_radicand": 0.25,
+      "passed": true
+    },
+    {
+      "s": -0.3,
+      "c": 0.5,
+      "min_radicand": 0.22935781249999998,
+      "passed": true
+    },
+    {
+      "s": 0.3,
+      "c": 0.2,
+      "min_radicand": 0.20408163999999998,
+      "passed": true
+    },
+    {
+      "s": -0.8,
+      "c": 0.1,
+      "min_radicand": 0.05952384,
+      "passed": true
+    },
+    {
+      "s": 0.5,
+      "c": 1.0,
+      "min_radicand": 0.22222225,
+      "passed": true
+    },
+    {
+      "s": 0.0,
+      "c": 0.05,
+      "min_radicand": 0.25,
+      "passed": true
+    }
+  ],
+  "admissible_all_passed": true,
+  "boundary": [
+    {
+      "s": 0.0,
+      "c": 0.0,
+      "max_error_vs_maxP0": 0.0,
+      "n_sign_changes_P": 0,
+      "passed": true
+    },
+    {
+      "s": -0.3,
+      "c": 0.0,
+      "max_error_vs_maxP0": 0.0,
+      "n_sign_changes_P": 1,
+      "passed": true
+    },
+    {
+      "s": 0.5,
+      "c": 0.0,
+      "max_error_vs_maxP0": 0.0,
+      "n_sign_changes_P": 2,
+      "passed": true
+    },
+    {
+      "s": -1.0,
+      "c": 0.0,
+      "max_error_vs_maxP0": 0.0,
+      "n_sign_changes_P": 2,
+      "passed": true
+    },
+    {
+      "s": 1.0,
+      "c": 0.0,
+      "max_error_vs_maxP0": 0.0,
+      "n_sign_changes_P": 2,
+      "passed": true
+    }
+  ],
+  "boundary_all_passed": true,
+  "remark37": {
+    "s": -0.55,
+    "c": -0.05,
+    "chi_computed": 0.05062500000000001,
+    "chi_published": 0.0506,
+    "chi_error": 2.5000000000011124e-05,
+    "z_roots_analytic": [
+      1.1544307851020348,
+      4.2776679803300635
+    ],
+    "z_neg_interval_numeric": [
+      1.1545,
+      4.2776000000000005
+    ],
+    "z_neg_interval_published": [
+      1.154,
+      4.278
+    ],
+    "z_neg_low_error": 0.000500000000000167,
+    "z_neg_high_error": 0.00039999999999906777,
+    "R_vertex_analytic": -0.12345679012345678,
+    "R_vertex_published": -0.1235,
+    "R_vertex_error": 4.32098765432154e-05,
+    "min_rad_numeric": -0.12345678999999996,
+    "z_at_min_rad_numeric": 2.716,
+    "passed_chi": true,
+    "passed_interval": true,
+    "passed_vertex": true
+  },
+  "overall_passed": true
+}

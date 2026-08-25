@@ -1,0 +1,52 @@
+[
+  {
+    "scenario": 1,
+    "label": "Scenario 1: Budget satisfied (\u03b8=0.04T, s=0, c=0.3, m=0)",
+    "T_eval": 1.0,
+    "theta": 0.04000000000000001,
+    "s": 0.0,
+    "c": 0.3,
+    "calendar_decomp_max_err": 9.59949758572165e-11,
+    "calendar_decomp_ok": true,
+    "budget_satisfied": true,
+    "calendar_ok": true,
+    "dTw_min": 0.04,
+    "df_ds_fd_err": 4.919566976013812e-10,
+    "df_dc_fd_err": 4.629567840197524e-10,
+    "df_daj_fd_errs": []
+  },
+  {
+    "scenario": 2,
+    "label": "Scenario 2: Near boundary (\u03b8=0.04T, s=-0.1T, c=0.3, a=[-0.1sin(T)])",
+    "T_eval": 1.0,
+    "theta": 0.04000000000000001,
+    "s": -0.1,
+    "c": 0.3,
+    "calendar_decomp_max_err": 1.228474544312519e-10,
+    "calendar_decomp_ok": true,
+    "budget_satisfied": true,
+    "calendar_ok": true,
+    "dTw_min": 0.031414323732192044,
+    "df_ds_fd_err": 4.3071235467095903e-10,
+    "df_dc_fd_err": 5.666418445571253e-10,
+    "df_daj_fd_errs": [
+      4.5637013135549354e-10
+    ]
+  },
+  {
+    "scenario": 3,
+    "label": "Scenario 3: Violated (\u03b8=0.04 const, s=-0.5T, c=0.3, m=0)",
+    "T_eval": 1.0,
+    "theta": 0.04000000000000001,
+    "s": -0.5,
+    "c": 0.3,
+    "calendar_decomp_max_err": 5.979738926242817e-11,
+    "calendar_decomp_ok": true,
+    "budget_satisfied": false,
+    "calendar_ok": false,
+    "dTw_min": -0.05411685322588766,
+    "df_ds_fd_err": 9.234719655637491e-10,
+    "df_dc_fd_err": 7.695515336081371e-10,
+    "df_daj_fd_errs": []
+  }
+]
